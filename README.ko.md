@@ -2,15 +2,15 @@
 
 **Soft Story에서는 AI에게 원하는 편집을 말로 설명하고, 제안을 확인한 뒤 적용하거나 되돌릴 수 있습니다.** 내레이션 한 줄을 고치면 그 문장만 다시 녹음할 수 있고, 뒤에 이어지는 음성과 자막은 새 길이에 맞춰 함께 움직입니다.
 
-**[영상 편집기 열기](https://softstoryaudio.com/studio/edit?utm_source=github&utm_medium=referral&utm_campaign=edit01&utm_content=ko)** · [실습 파일 내려받기](https://github.com/wkdrns202/soft-story-video-editor/archive/refs/heads/main.zip) · [English](README.md)
+**[영상 편집기 열기](https://softstoryaudio.com/studio/edit?utm_source=github&utm_medium=referral&utm_campaign=edit01&utm_content=ko)** · [실습 파일 내려받기](https://github.com/wkdrns202/soft-story-ai-video-editor/archive/refs/heads/main.zip) · [English](README.md)
 
-[![막차. 노을 진 강 위로 열차가 지나가는 동안 세 줄의 한국어 대화가 나타납니다.](assets/last-train-ko.gif)](https://github.com/wkdrns202/soft-story-video-editor/archive/refs/heads/main.zip)
+[![막차. 노을 진 강 위로 열차가 지나가는 동안 세 줄의 한국어 대화가 나타납니다.](assets/last-train-ko.gif)](https://github.com/wkdrns202/soft-story-ai-video-editor/archive/refs/heads/main.zip)
 
 *막차* · 10초. 미리보기는 가로로 길게 잘라 자막을 넣었습니다. [오프라인 실습 파일](examples/last-train/README.md#한국어)에서 만든 원본 MP4에는 소리와 자막이 없습니다. [한국어 자막](examples/last-train/ko.srt) · [영어 자막](examples/last-train/en.srt)
 
 ## 첫 편집 해 보기
 
-1. [실습 파일](https://github.com/wkdrns202/soft-story-video-editor/archive/refs/heads/main.zip)의 압축을 풉니다. PC용 Chrome이나 Edge에서 `examples/last-train/index.html`을 열고 **MP4 저장**을 누르세요. [웹 편집기](https://softstoryaudio.com/studio/edit?utm_source=github&utm_medium=referral&utm_campaign=edit01&utm_content=ko_start)에 로그인한 뒤 `last-train.mp4`를 추가합니다.
+1. [실습 파일](https://github.com/wkdrns202/soft-story-ai-video-editor/archive/refs/heads/main.zip)의 압축을 풉니다. PC용 Chrome이나 Edge에서 `examples/last-train/index.html`을 열고 **MP4 저장**을 누르세요. [웹 편집기](https://softstoryaudio.com/studio/edit?utm_source=github&utm_medium=referral&utm_campaign=edit01&utm_content=ko_start)에 로그인한 뒤 `last-train.mp4`를 추가합니다.
 2. 영상을 선택하고 열차가 다리 한가운데 오는 **5초**에서 멈춥니다. 위쪽 말풍선을 눌러 다음 문장을 보냅니다.
 
    > 선택한 영상을 지금 재생 위치에서 둘로 나눠 줘.
@@ -37,4 +37,4 @@
 
 기본 편집은 원본 영상을 기기에 둔 채 진행합니다. 영상 더빙은 원본을 업로드해야 합니다. 무료 플랜의 AI 음성은 개인·비상업 용도로 사용할 수 있으며, 공유 시 [이용약관](https://softstoryaudio.com/terms)에 따라 출처를 표시해야 합니다.
 
-[문제 제보](https://github.com/wkdrns202/soft-story-video-editor/issues/new/choose)에는 예제 이름과 재생 시각을 적어 주세요. 공개 글에 개인 영상, 음성, 계정 정보는 올리지 마세요.
+[문제 제보](https://github.com/wkdrns202/soft-story-ai-video-editor/issues/new/choose)에는 예제 이름과 재생 시각을 적어 주세요. 공개 글에 개인 영상, 음성, 계정 정보는 올리지 마세요.

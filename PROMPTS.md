@@ -1,6 +1,6 @@
 # Editing prompts for Last Train
 
-[Open Soft Story](https://softstoryaudio.com/studio/edit?utm_source=github&utm_medium=referral&utm_campaign=edit01&utm_content=prompts_en) · [Get the sample](https://github.com/wkdrns202/soft-story-video-editor/archive/refs/heads/main.zip) · [한국어](#한국어)
+[Open Soft Story](https://softstoryaudio.com/studio/edit?utm_source=github&utm_medium=referral&utm_campaign=edit01&utm_content=prompts_en) · [Get the sample](https://github.com/wkdrns202/soft-story-ai-video-editor/archive/refs/heads/main.zip) · [한국어](#한국어)
 
 Try one prompt at a time. Select the item first, then leave the selection and playhead in place until you review the proposal. Each change below is independent. Use **Undo** to reset between takes.
 
@@ -38,7 +38,7 @@ The first two captions should stay the same. For a different mood, try “There�
 
 ## 한국어
 
-[편집기 열기](https://softstoryaudio.com/studio/edit?utm_source=github&utm_medium=referral&utm_campaign=edit01&utm_content=prompts_ko) · [실습 파일 받기](https://github.com/wkdrns202/soft-story-video-editor/archive/refs/heads/main.zip)
+[편집기 열기](https://softstoryaudio.com/studio/edit?utm_source=github&utm_medium=referral&utm_campaign=edit01&utm_content=prompts_ko) · [실습 파일 받기](https://github.com/wkdrns202/soft-story-ai-video-editor/archive/refs/heads/main.zip)
 
 한 번에 한 가지씩 요청합니다. 장면을 먼저 선택하고, 제안을 확인할 때까지 선택 항목과 재생 위치를 그대로 두세요. 실습을 하나 마치면 **실행 취소**로 처음 상태로 돌아갑니다.
 

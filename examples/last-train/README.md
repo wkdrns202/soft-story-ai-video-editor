@@ -2,7 +2,7 @@
 
 [Open the editor guide](../../README.md) · [한국어](#한국어)
 
-**Make the clip offline.** [Download the ZIP](https://github.com/wkdrns202/soft-story-video-editor/archive/refs/heads/main.zip), extract it and open `examples/last-train/index.html` in a current desktop version of Chrome or Edge. Keep the files together. Choose **Save MP4**. The page draws the animation from scratch and saves `last-train.mp4` to your downloads. No server, sign-in or package installation is needed for this step.
+**Make the clip offline.** [Download the ZIP](https://github.com/wkdrns202/soft-story-ai-video-editor/archive/refs/heads/main.zip), extract it and open `examples/last-train/index.html` in a current desktop version of Chrome or Edge. Keep the files together. Choose **Save MP4**. The page draws the animation from scratch and saves `last-train.mp4` to your downloads. No server, sign-in or package installation is needed for this step.
 
 The preview opens at the midpoint. Drag the slider back or press play to watch the train leave. The two subtitle buttons let you download `en.srt` and `ko.srt`. Preview text stays separate from the video so you can edit it afterward. Your browser needs an H.264 encoder for MP4 export.
 
@@ -22,7 +22,7 @@ Check the third line at 00:07. In English it reads “I wanted to walk you home.
 
 [편집기 안내](../../README.ko.md) · [편집 요청 예시](../../PROMPTS.md#한국어)
 
-**오프라인에서 영상 만들기** — [ZIP 파일](https://github.com/wkdrns202/soft-story-video-editor/archive/refs/heads/main.zip)의 압축을 풉니다. 파일을 같은 폴더에 두고 최신 PC용 Chrome 또는 Edge에서 `examples/last-train/index.html`을 여세요. **MP4 저장**을 누르면 브라우저가 장면을 그려 `last-train.mp4`로 저장합니다. 이 실습에는 서버 연결이나 로그인, 추가 설치가 필요 없습니다. MP4 저장에는 브라우저의 H.264 인코더를 사용합니다.
+**오프라인에서 영상 만들기** — [ZIP 파일](https://github.com/wkdrns202/soft-story-ai-video-editor/archive/refs/heads/main.zip)의 압축을 풉니다. 파일을 같은 폴더에 두고 최신 PC용 Chrome 또는 Edge에서 `examples/last-train/index.html`을 여세요. **MP4 저장**을 누르면 브라우저가 장면을 그려 `last-train.mp4`로 저장합니다. 이 실습에는 서버 연결이나 로그인, 추가 설치가 필요 없습니다. MP4 저장에는 브라우저의 H.264 인코더를 사용합니다.
 
 처음에는 열차가 다리 가운데 오는 5초 장면이 보입니다. 재생 위치를 앞으로 옮기거나 재생 버튼을 눌러 보세요. 미리보기의 글자는 영상에 들어가지 않습니다. 자막이 필요하면 한국어와 영어 중 하나를 골라 SRT 파일을 받으세요.
 
