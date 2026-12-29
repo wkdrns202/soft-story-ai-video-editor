@@ -1,0 +1,12 @@
+# Generated exercises and local working files
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.zip
+.env*
+.DS_Store
+Thumbs.db
+node_modules/

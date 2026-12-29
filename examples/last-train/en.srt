@@ -1,0 +1,11 @@
+1
+00:00:00,250 --> 00:00:02,750
+Did you catch the last train?
+
+2
+00:00:03,250 --> 00:00:05,750
+No. I let it go.
+
+3
+00:00:06,500 --> 00:00:09,625
+I wanted to walk you home.

@@ -1,0 +1,39 @@
+name: Editor feedback / 편집기 피드백
+description: Reproduce a problem using Last Train or fictional text. 예제나 가상 문장으로 문제를 알려 주세요.
+title: "[Editor] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Use the sample. Leave out private clips, voices, project URLs, account details and credentials.
+        공개 글입니다. 예제를 이용하고 개인 영상, 음성, 프로젝트 주소, 계정 정보와 인증 정보는 제외해 주세요.
+  - type: dropdown
+    id: feature
+    attributes:
+      label: Feature / 기능
+      options:
+        - Chat editing / 대화 편집
+        - Timeline and export / 타임라인과 저장
+        - Captions and voiceover / 자막과 음성
+        - Dubbing and translation / 더빙과 번역
+        - Sample files or instructions / 예제와 사용법
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device / 브라우저와 기기
+      placeholder: Desktop Chrome, mobile Safari…
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and timestamp / 재현 순서와 시각
+      placeholder: "Last Train, 00:05, select the clip and split at the playhead."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result / 기대한 결과와 실제 결과
+    validations:
+      required: true

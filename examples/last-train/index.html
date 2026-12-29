@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' data:; base-uri 'none'; form-action 'none'; connect-src 'none'"
+    />
+    <title>Last Train · Soft Story</title>
+    <link rel="stylesheet" href="sample.css" />
+    <script defer src="scene.js"></script>
+    <script defer src="encode.js"></script>
+    <script defer src="sample.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wordmark">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" rx="11" fill="#372b55" />
+          <path d="M8 19a10 10 0 0 1 20 0" fill="#ffb583" />
+          <path
+            d="M7 21h13m3 0h6M11 25h14M15 29h6"
+            fill="none"
+            stroke="#ffe6c2"
+            stroke-width="1.6"
+            stroke-linecap="round"
+          /></svg
+        >Soft Story
+      </div>
+      <nav aria-label="Language">
+        <button id="en" lang="en" type="button" aria-pressed="true">EN</button
+        ><button type="button" id="ko" lang="ko" aria-pressed="false">한국어</button>
+      </nav>
+    </header>
+    <main>
+      <div class="heading">
+        <span data-copy="label">Editing exercise</span
+        ><span>10s&nbsp; / &nbsp;24 fps&nbsp; / &nbsp;1280 × 720</span>
+      </div>
+      <h1 data-copy="title">Last Train</h1>
+      <div class="layout">
+        <section>
+          <div class="film">
+            <div class="picture">
+              <canvas
+                id="view"
+                width="1280"
+                height="720"
+                role="img"
+                aria-label="An orange train crosses a bridge at sunset."
+              ></canvas>
+              <div id="sub"></div>
+            </div>
+            <div class="controls">
+              <button id="play" type="button" aria-label="Play">
+                <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+                  <path id="playicon" fill="currentColor" d="M5 3L17 10L5 17Z" />
+                </svg>
+              </button>
+              <output id="now" for="seek">05.00</output
+              ><input
+                type="range"
+                id="seek"
+                min="0"
+                max="239"
+                step="1"
+                value="120"
+                aria-label="Frame"
+              /><span>10.00</span>
+            </div>
+          </div>
+          <div class="setting">
+            <span data-copy="preview">Caption preview</span>
+            <div role="group" id="tracks" aria-label="Caption preview">
+              <button type="button" id="off" data-copy="off" aria-pressed="false">Off</button
+              ><button type="button" id="track-en" lang="en" aria-pressed="true">English</button
+              ><button type="button" id="track-ko" lang="ko" aria-pressed="false">한국어</button>
+            </div>
+          </div>
+        </section>
+        <aside>
+          <h2 data-copy="make">Get the source files</h2>
+          <p data-copy="lead">
+            Make a silent clip on this device. Captions stay in separate files so you can edit
+            them.
+          </p>
+          <button type="button" id="save" class="download">
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+              <path
+                d="M10 2V12M6 8l4 4 4-4M3 12v4h14v-4"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg
+            ><span id="save-text">Save MP4</span>
+          </button>
+          <div class="links">
+            <a href="en.srt" download="en.srt" lang="en">English · SRT ↓</a
+            ><a href="ko.srt" download="ko.srt" lang="ko">한국어 · SRT ↓</a>
+          </div>
+          <p id="state" role="status"></p>
+        </aside>
+      </div>
+      <div class="task">
+        <div>
+          <h2 data-copy="lesson">Try a cut at 00:05</h2>
+          <p data-copy="steps">
+            Open your MP4 in the editor. Select the clip, pause at five seconds and ask in chat.
+          </p>
+          <blockquote data-copy="ask">Split the selected clip at the playhead.</blockquote>
+        </div>
+        <a
+          id="editor"
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://softstoryaudio.com/studio/edit?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=edit01&amp;utm_content=practice"
+          ><span data-copy="open">Open editor</span> ↗</a
+        >
+      </div>
+      <footer data-copy="foot">
+        The exercise runs offline. The web editor opens separately. AI chat requires sign-in and
+        credits.
+      </footer>
+      <noscript
+        >Enable JavaScript to draw the scene. 자바스크립트를 켜야 장면을 그릴 수 있어요.</noscript
+      >
+    </main>
+  </body>
+</html>
