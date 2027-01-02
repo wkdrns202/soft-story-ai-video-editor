@@ -10,3 +10,5 @@
 .DS_Store
 Thumbs.db
 node_modules/
+# The ON AIR source clip is part of the kit
+!examples/on-air-teaser/on-air-studio.mp4
